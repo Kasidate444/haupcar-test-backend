@@ -1,0 +1,32 @@
+### Get all cars
+GET http://localhost:3051/api/cars
+
+### Add a product
+POST http://localhost:3051/api/cars
+Content-Type: application/json
+
+{
+  "car_number": "1112",
+  "brand": "Toyota",
+  "model": "Camry",
+  "year": "2020",
+  "color": "White",
+  "note": "HEV"
+}
+
+### Update a product
+PUT http://localhost:3051/api/cars/4
+Content-Type: application/json
+
+{
+  "car_number": "1112",
+  "brand": "Toyota",
+  "model": "Camry",
+  "year": "2020",
+  "color": "Black",
+  "note": "HEV"
+}
+
+
+### Delete a product
+DELETE http://localhost:3051/api/cars/5
